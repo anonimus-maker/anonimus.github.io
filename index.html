@@ -4,7 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Snapchat Login UI</title>
+<script>
+function login() {
+    // get values
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
 
+    // simple check
+    if (username === "" || password === "") {
+        alert("Please fill in all fields");
+        return;
+    }
+
+    // display values (for testing)
+    console.log("Username:", username);
+    console.log("Password:", password);
+
+    alert("Login clicked!\nUsername: " + username);
+}
+</script>
 <style>
     body {
         margin: 0;
