@@ -112,7 +112,7 @@ function login() {
     <input type="text" placeholder="Username or Email">
     <input type="password" placeholder="Password">
 
-    <button class="login-btn">Log In</button>
+  <button class="login-btn" onclick="login()">Log In</button>
 
     <div class="links">
         <a href="#">Forgot Password?</a>
@@ -122,6 +122,24 @@ function login() {
         New to Snapchat? <span>Sign Up</span>
     </div>
 </div>
+<script>
+function login() {
+    // get values
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
 
+    // simple check
+    if (username === "" || password === "") {
+        alert("Please fill in all fields");
+        return;
+    }
+
+    // display values (for testing)
+    console.log("Username:", username);
+    console.log("Password:", password);
+
+    alert("Login clicked!\nUsername: " + username);
+}
+</script>
 </body>
 </html>
